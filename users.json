@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Демо Користувач",
+      "email": "demo@example.com",
+      "phone": "+380991234567",
+      "password": "ZGVtbw==",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ]
+}
